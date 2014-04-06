@@ -1,1 +1,3 @@
-Welcome to the algorithmic wiki!
+Welcome to the algorithmic trading testing support wiki!
+
+More can be found on our home page.
