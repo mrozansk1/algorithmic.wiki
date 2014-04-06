@@ -5,4 +5,4 @@ To create an algorithm first investor has to specify it's logic as a set of math
 
 More can be found on our home page.
 
-[http://empirica.pl](http://empirica.pl)
+[Algorithmic Trading](http://empirica.pl)
