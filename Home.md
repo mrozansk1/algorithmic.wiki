@@ -5,4 +5,8 @@ To create an algorithm first investor has to specify it's logic as a set of math
 
 More can be found on our home page.
 
-[Algorithmic Trading](http://empirica.pl)
+"Empirica is a software house that helps financial institutions and FinTech startups all over the world in the development of their software systems. Empirica focuses exclusively on financial technologies, which gives a serious know-how advantage over other IT companies and software houses and allows to develop high-quality software on time and within the budget.
+Empirica core product is the Algorithmic Trading Platform, a software solution that supports financial institutions in all aspects of automation of trading operations. It provides complete environment to create, test and execute algorithmic strategies. That environment speeds up the development process of new trading algorithms which is the crucial advantage in the world of ever changing market conditions. "
+
+
+[Algorithmic Trading](http://empirica.io)
