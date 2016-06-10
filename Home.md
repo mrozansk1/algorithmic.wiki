@@ -9,4 +9,4 @@ More can be found on our home page.
 Empirica core product is the Algorithmic Trading Platform, a software solution that supports financial institutions in all aspects of automation of trading operations. It provides complete environment to create, test and execute algorithmic strategies. That environment speeds up the development process of new trading algorithms which is the crucial advantage in the world of ever changing market conditions. "
 
 
-[Algorithmic Trading](http://empirica.io)
+[Algorithmic Trading Software](http://empirica.io)
