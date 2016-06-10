@@ -6,4 +6,4 @@ In 2014, 358 European tech companies were bought for over €80.14B. Out of thos
 
 Promotion, support, and advice is also offered to winners of the competition, not to mention access to the services of Digital Catapult, an organisation focused on advancing the UK’s best digital ideas through collaboration.  
 
-[Fintech](http://empirica.io/blog/fintech-lessons-learned/)
+[algo trading software](http://empirica.io)
